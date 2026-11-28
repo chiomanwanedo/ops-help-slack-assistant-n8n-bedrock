@@ -29,7 +29,7 @@ Built as part of Cloudboosta's *AI-Native Cloud* programme (Week 3).
 
 Every answer followed the three-part format: what it means, likely cause, check next.
 
-**An honest caveat:** the system prompt includes a short list of known error signatures, and three of these four errors (ExpiredToken, ThrottlingException and the Lambda timeout) are on it, so the model was given a hint for them. S3 AccessDenied is the only one it identified with no hint. A fairer test would use errors the prompt doesn't mention.
+**An honest caveat:** the system prompt includes a short list of known error signatures, and three of these four errors (ExpiredToken, ThrottlingException and the Lambda timeout) are on it, so the model was given a hint for them. S3 AccessDenied is the only one of the four that the prompt does not mention, so it is the best evidence the model can explain an error on its own. A fairer test would use errors the prompt doesn't mention.
 
 ## Screenshots
 
